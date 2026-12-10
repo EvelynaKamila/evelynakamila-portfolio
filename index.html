@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evelyna Kamila | Portofolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;700;800&family=Cormorant+Garamond:ital,wght@1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121245;--fg:#f4f4f5;--mute:#8791a8;--line:rgba(115, 134, 186, 0.459);--grid:rgba(255,255,255,.04)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{background:var(--bg);color:var(--fg);font-family:"Plus Jakarta Sans",system-ui,sans-serif;line-height:1.6;
+background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px),linear-gradient(180deg,#050129 0%,#070631 55%,#00010b 100%);background-size:56px 56px,56px 56px,100% 100%;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+/* navbar pil */
+nav{position:fixed;top:20px;left:50%;transform:translateX(-50%);width:min(1000px,92vw);z-index:10;display:flex;align-items:center;justify-content:space-between;
+padding:12px 24px;border:1px solid var(--line);border-radius:9999px;background:rgba(10,12,35,.6);backdrop-filter:blur(14px)}
+.logo{font-weight:800;letter-spacing:.2em;font-size:.9rem}
+nav ul{display:flex;gap:28px;list-style:none}
+nav ul a{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);transition:color .2s}
+nav ul a:hover{color:#fff}
+
+section{position:relative;max-width:1000px;margin:0 auto;padding:110px 24px}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;max-width:none}
+
+/* blob */
+.blob{position:absolute;z-index:-1;background:radial-gradient(circle at 30% 25%,#3a4380,#10143a 70%);
+border-radius:60% 40% 30% 70%/60% 30% 70% 40%;animation:float 14s ease-in-out infinite}
+.b1{width:300px;height:300px;top:14%;right:8%}
+.b2{width:230px;height:230px;bottom:12%;left:8%;animation-delay:-5s}
+@keyframes float{50%{transform:translateY(-28px) rotate(8deg);border-radius:30% 70% 60% 40%/50% 60% 30% 60%}}
+
+.kicker{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.5rem;color:#cfd3dc}
+h1{font-size:clamp(2.6rem,8vw,6rem);font-weight:800;letter-spacing:-.04em;line-height:1.05;margin:10px 0 24px;
+background:linear-gradient(180deg,#fff 35%,#6b6b72);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:640px;font-size:1.15rem;font-weight:300;color:var(--mute)}
+.hero p b{color:#fff;font-weight:700}
+.btn{display:inline-flex;gap:10px;align-items:center;margin-top:36px;padding:16px 32px;border:1px solid var(--line);border-radius:9999px;
+font-size:.75rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;transition:background .25s,color .25s}
+.btn:hover{background:#fff;color:#000}
+
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;letter-spacing:-.03em;margin-bottom:36px}
+h2 i{font-family:"Cormorant Garamond",serif;font-weight:400;color:var(--mute)}
+
+/* skills */
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{padding:9px 18px;border:1px solid var(--line);border-radius:9999px;font-size:.9rem;color:#d4d7de;background:rgba(255,255,255,.02)}
+
+/* proyek */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{padding:28px;border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,.02);transition:border-color .25s,transform .25s}
+.card:hover{border-color:rgba(255,255,255,.35);transform:translateY(-4px)}
+.card h3{font-size:1.15rem;margin-bottom:8px}
+.card p{color:var(--mute);font-size:.95rem;margin-bottom:16px}
+.card small{color:#aab0bf;font-size:.8rem}
+.card-links{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.card-links a{padding:8px 16px;border:1px solid var(--line);border-radius:9999px;font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;transition:background .2s,color .2s}
+.card-links a:hover{background:var(--fg);color:var(--bg)}
+
+/* pengalaman */
+.tl{border-left:1px solid var(--line);margin-left:6px}
+.job{position:relative;padding:0 0 38px 32px}
+.job::before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:#fff}
+.job h3{font-size:1.1rem}
+.job .when{color:var(--mute);font-size:.85rem;margin-bottom:6px}
+.job p{color:#b4b9c6;max-width:620px}
+
+/* skills matrix */
+.eyebrow{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.25rem;color:var(--mute);margin-bottom:6px}
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.skill-card{--mx:50%;--my:0%;position:relative;display:flex;flex-direction:column;min-height:340px;padding:26px;border:1px solid var(--line);border-radius:24px;
+background:rgba(255,255,255,.02);overflow:hidden;transition:transform .3s,border-color .3s}
+.skill-card::before{content:"";position:absolute;inset:0;opacity:0;transition:opacity .3s;pointer-events:none;
+background:radial-gradient(320px circle at var(--mx) var(--my),rgba(255,255,255,.09),transparent 70%)}
+.skill-card:hover{transform:translateY(-6px);border-color:rgba(255,255,255,.3)}
+.skill-card:hover::before{opacity:1}
+.sc-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:34px}
+.sc-icon{width:48px;height:48px;display:grid;place-items:center;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.04)}
+.sc-icon svg{width:22px;height:22px;fill:none;stroke:var(--fg);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sc-num{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.3rem;color:var(--mute)}
+.skill-card h3{font-size:1.2rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.03);
+font-family:"JetBrains Mono",monospace;font-size:.78rem;transition:border-color .2s,background .2s}
+.tags span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent,#8ea2ff)}
+.tags span:hover{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.07)}
+.sc-foot{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.sc-foot small{font-family:"JetBrains Mono",monospace;font-size:.65rem;letter-spacing:.08em;color:var(--mute)}
+.dots{display:flex;gap:5px}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--line)}
+.dots i:last-child{background:var(--accent,#8ea2ff)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+.reveal:nth-child(2){transition-delay:.12s}.reveal:nth-child(3){transition-delay:.24s}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+footer{text-align:center;padding:60px 24px 80px;color:var(--mute);font-size:.9rem;border-top:1px solid var(--line)}
+footer a{color:#fff;margin:0 10px;border-bottom:1px solid var(--line)}
+
+@media(max-width:640px){nav ul{gap:14px}nav ul a{font-size:.62rem;letter-spacing:.1em}.logo{display:none}nav{justify-content:center}.blob{opacity:.5}}
+@media(prefers-reduced-motion:reduce){.blob{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#home">Evelyna Kamila</a>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+  </ul>
+</nav>
+
+<section id="home" class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="kicker">Get to know about me,</div>
+  <h1>Evelyna Kamila</h1>
+  <p>Mahasiswa <b>Sains Data</b> yang tertarik pada <b>analisis data</b>, machine learning, dan memakai data untuk menyelesaikan masalah nyata.</p>
+  <a class="btn" href="#projects">Lihat proyek &rarr;</a>
+</section>
+
+<section id="skills">
+  <p class="eyebrow">Capabilities Matrix</p>
+  <h2>Technical Stack <i>&amp; core skills</i></h2>
+
+  <div class="skill-grid">
+
+    <article class="skill-card reveal">
+      <div class="sc-top">
+        <div class="sc-icon"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></div>
+        <span class="sc-num">Module 01</span>
+      </div>
+      <h3>Languages</h3>
+      <div class="tags"><span>Python</span><span>SQL</span><span>R</span></div>
+      <div class="sc-foot"><small>[STATUS: COMPILED]</small><div class="dots"><i></i><i></i><i></i></div></div>
+    </article>
+
+    <article class="skill-card reveal">
+      <div class="sc-top">
+        <div class="sc-icon"><svg viewBox="0 0 24 24"><path d="m5 8 5 4-5 4M12 17h7"/></svg></div>
+        <span class="sc-num">Module 02</span>
+      </div>
+      <h3>Tools &amp; Environment</h3>
+      <div class="tags"><span>XAMPP</span><span>MySQL</span><span>SQLite</span><span>Git &amp; GitHub</span><span>Google Colab</span><span>Power BI</span><span>Streamlit</span><span>Visual Studio Code</span></div>
+      <div class="sc-foot"><small>[STATUS: COMPILED]</small><div class="dots"><i></i><i></i><i></i></div></div>
+    </article>
+
+    <article class="skill-card reveal">
+      <div class="sc-top">
+        <div class="sc-icon"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 16V9M11 16V5M16 16v-5M21 16V8"/></svg></div>
+        <span class="sc-num">Module 03</span>
+      </div>
+      <h3>Core Expertise</h3>
+      <div class="tags"><span>Data Cleaning</span><span>Data Prepocessing</span><span>Data Visualization</span><span>Machine Learning</span><span>Forecasting</span></div>
+      <div class="sc-foot"><small>[STATUS: COMPILED]</small><div class="dots"><i></i><i></i><i></i></div></div>
+    </article>
+
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>Dashboard Hujan Radar Jawa Timur</h3>
+      <p>Analisis 41 citra radar cuaca BMKG Juanda untuk memetakan hujan sedang, lebat, dan ekstrem per kabupaten/kota, lengkap dengan peta animasi, heatmap waktu, dan ringkasan temuan otomatis.</p>
+      <small>Python · Plotly · Streamlit · Pengolahan Citra</small>
+      <div class="card-links">
+        <a href="https://dashboard-radar-jatim.streamlit.app" target="_blank" rel="noopener">Live Demo &#8599;</a>
+        <a href="https://github.com/EvelynaKamila/pcd-radar-hujan" target="_blank" rel="noopener">GitHub &#8599;</a>
+      </div>
+    </article>
+    <article class="card">
+      <h3>Juanda Weather Intelligence</h3>
+      <p>Dashboard interaktif untuk eksplorasi data cuaca Juanda 2022 sampai 2026 (1.734 observasi) dan prediksi kelas hujan esok hari: tidak hujan, hujan ringan, atau hujan sedang-lebat.</p>
+      <small>Python · Streamlit · Scikit-learn · Plotly · Open-Meteo</small>
+      <div class="card-links">
+        <a href="https://dashboard-kelas-hujan.streamlit.app" target="_blank" rel="noopener">Live Demo &#8599;</a>
+        <a href="https://github.com/EvelynaKamila/dashboard-kelas-hujan" target="_blank" rel="noopener">GitHub &#8599;</a>
+      </div>
+    </article>
+    <a class="card" href="#" target="_blank" rel="noopener">
+      <h3>Judul Proyek 3</h3>
+      <p>Tambah atau hapus kartu sesuai jumlah proyekmu. Ganti tautan # dengan link GitHub.</p>
+      <small>SQL · Tableau</small>
+    </a>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="tl">
+    <div class="job">
+      <h3>Posisi / Organisasi</h3>
+      <div class="when">2025 – sekarang</div>
+      <p>Tulis tanggung jawab dan pencapaian utamamu dalam satu-dua kalimat.</p>
+    </div>
+    <div class="job">
+      <h3>Pengalaman Lain</h3>
+      <div class="when">2024 – 2025</div>
+      <p>Magang, kepanitiaan, kompetisi, atau sertifikasi bisa masuk di sini.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Mari terhubung</p>
+  <p style="margin-top:12px"><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:email@kamu.com">Email</a></p>
+</footer>
+
+<script>
+document.querySelectorAll('.skill-card').forEach(c=>{
+  c.addEventListener('mousemove',e=>{
+    const r=c.getBoundingClientRect();
+    c.style.setProperty('--mx',(e.clientX-r.left)+'px');
+    c.style.setProperty('--my',(e.clientY-r.top)+'px');
+  });
+});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
